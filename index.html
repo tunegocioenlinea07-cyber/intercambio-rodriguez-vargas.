@@ -78,39 +78,4 @@
 
     const DEFAULT_PLACEHOLDERS = [
       { id: 'ph-1', title: 'Nochebuena en familia', subtitle: 'Sube tu foto favorita de la cena', gradient: 'from-[#991b1b] via-[#7f1d1d] to-[#14532d]', emoji: '🎄' },
-      { id: 'ph-2', title: 'La familia Rodríguez - Vargas', subtitle: 'Nuestro recuerdo juntos', gradient: 'from-[#14532d] via-[#166534] to-[#92400e]', emoji: '✨' },
-      { id: 'ph-3', title: 'Los más pequeños', subtitle: '¡La alegría de la Navidad!', gradient: 'from-[#b45309] via-[#991b1b] to-[#14532d]', emoji: '🎁' }
-    ];
-
-    let currentTab = 'sorteo';
-    let adminUnlocked = false;
-    let wishlistFilter = 'ALL';
-    let wishlistSearch = '';
-    let assignmentsState = loadAssignments();
-    let openedState = loadOpened();
-    let wishlistsState = loadWishlists();
-    let memoriesState = loadMemories();
-
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
-    }
-
-    function showToast(msg, type) {
-      const el = document.getElementById('toast');
-      el.textContent = msg;
-      el.className = 'fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-lg text-white border border-[#d4af37] ' +
-        (type === 'error' ? 'bg-[#991b1b]' : 'bg-[#14532d]');
-      el.classList.remove('hidden');
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.classList.add('hidden'), 2800);
-    }
-
-    function isExcluded(giver, receiver) {
-      if (giver === receiver) return true;
-      for (const [a, b] of COUPLES) {
-        if ((giver === a && receiver === b) || (giver
+      { id: 'ph-2', title: 'La familia Rodríguez - Vargas', subtitle: 'Nuestro recuerdo
