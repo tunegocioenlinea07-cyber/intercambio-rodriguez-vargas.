@@ -1,24 +1,27 @@
-<!-- ... existing code ... -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intercambio Familia Rodríguez - Vargas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
     @keyframes popIn {
       0% { transform: scale(0.92); opacity: 0; }
       70% { transform: scale(1.03); opacity: 1; }
       100% { transform: scale(1); opacity: 1; }
     }
-    .animate-pop {
-      animation: popIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
+    .animate-pop { animation: popIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
     .polaroid-card {
       background: #ffffff;
-      box-shadow: 0 10px 25px -8px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(212, 175, 55, 0.3);
+      box-shadow: 0 10px 25px -8px rgba(0, 0, 0, 0.25), 0 0 1px rgba(212, 175, 55, 0.3);
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
     .polaroid-card:hover {
-      transform: rotate(0deg) translateY(-3px) scale(1.01) !important;
-      box-shadow: 0 16px 32px -10px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(212, 175, 55, 0.65);
+      transform: rotate(0deg) translateY(-3px) scale(1.01);
+      box-shadow: 0 16px 32px -10px rgba(212, 175, 55, 0.65);
     }
-    .nav-tab {
-      transition: all 0.2s ease;
-    }
+    .nav-tab { transition: all 0.2s ease; }
     .nav-tab-active {
       background: linear-gradient(135deg, #14532d 0%, #166534 100%);
       color: #fefce8;
@@ -27,108 +30,66 @@
     }
   </style>
 </head>
-<!-- ... existing code ... -->
-      <!-- Global Header -->
-      <header class="px-6 pt-4 pb-5 text-center border-b border-amber-200/70 bg-gradient-to-b from-[#fefce8] to-[#fffbf0]">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#991b1b]/10 text-[#991b1b] text-xs font-bold tracking-wide uppercase mb-2.5 border border-[#d4af37]/60">
-          <span>🎄</span> Feliz Navidad · Amigo Secreto 2026 <span>✨</span>
-        </div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-[#14532d] tracking-tight leading-tight">
-          Intercambio Familia<br />
-          <span class="text-[#991b1b]">Rodríguez</span> <span class="text-[#d4af37]">-</span> <span class="text-[#166534]">Vargas</span>
-        </h1>
-      </header>
-
-      <!-- Global Navigation Tabs -->
-      <nav id="mainNav" class="px-3 sm:px-5 pt-3 pb-2 bg-[#fefce8]/90 border-b border-amber-200/70 flex gap-1.5 overflow-x-auto" aria-label="Navegación principal">
-        <button data-tab="sorteo" class="nav-tab flex-1 min-w-[72px] py-2 px-2 rounded-xl border border-amber-200 text-xs font-bold text-[#14532d] bg-white hover:bg-amber-50 whitespace-nowrap flex items-center justify-center gap-1">
-          <span>🎁</span><span>Sorteo</span>
-        </button>
-        <button data-tab="deseos" class="nav-tab flex-1 min-w-[96px] py-2 px-2 rounded-xl border border-amber-200 text-xs font-bold text-[#14532d] bg-white hover:bg-amber-50 whitespace-nowrap flex items-center justify-center gap-1">
-          <span>📝</span><span>Lista de Deseos</span>
-        </button>
-        <button data-tab="recuerdos" class="nav-tab flex-1 min-w-[96px] py-2 px-2 rounded-xl border border-amber-200 text-xs font-bold text-[#14532d] bg-white hover:bg-amber-50 whitespace-nowrap flex items-center justify-center gap-1">
-          <span>📸</span><span>Recuerdos 2026</span>
-        </button>
-        <button data-tab="admin" class="nav-tab flex-1 min-w-[68px] py-2 px-2 rounded-xl border border-amber-200 text-xs font-bold text-[#991b1b] bg-white hover:bg-red-50 whitespace-nowrap flex items-center justify-center gap-1">
-          <span>🛡️</span><span>Admin</span>
-        </button>
+<body class="min-h-screen bg-gradient-to-b from-[#fefce8] via-[#fffdf5] to-[#f0fdf4] text-[#14532d] antialiased">
+  <header class="sticky top-0 z-30 bg-[#14532d] text-[#fefce8] border-b-2 border-[#d4af37] shadow-md">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+      <div>
+        <p class="text-xs uppercase tracking-widest text-[#fde68a]">Feliz Navidad · Amigo Secreto</p>
+        <h1 class="text-lg sm:text-xl font-bold leading-tight">Intercambio Familia Rodríguez - Vargas</h1>
+      </div>
+      <nav id="mainNav" class="flex flex-wrap gap-1.5" aria-label="Secciones">
+        <button type="button" data-tab="sorteo" class="nav-tab nav-tab-active px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-[#d4af37]/50">🎁 Sorteo</button>
+        <button type="button" data-tab="wishlist" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-[#d4af37]/50 bg-white/10 text-[#fefce8]">📝 Lista de Deseos</button>
+        <button type="button" data-tab="memories" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-[#d4af37]/50 bg-white/10 text-[#fefce8]">📸 Recuerdos 2026</button>
+        <button type="button" data-tab="admin" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-[#d4af37]/50 bg-white/10 text-[#fefce8]">🔐 Admin</button>
       </nav>
+    </div>
+  </header>
 
-      <!-- Dynamic Views Container -->
-      <main id="appRoot" class="p-5 sm:p-7">
-<!-- ... existing code ... -->
+  <main id="appRoot" class="max-w-4xl mx-auto px-4 py-6"></main>
+
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl text-sm font-semibold shadow-lg text-white bg-[#14532d] border border-[#d4af37]"></div>
+
+  <script>
     const DEFAULT_ADMIN_PIN = 'ESTEBAN2026';
-    const GALLERY_STORAGE_KEY = 'rodriguez_vargas_gallery_v1';
-    const WISHLIST_STORAGE_KEY = 'rodriguez_vargas_wishlists_v1';
+    const PARTICIPANTS = [
+      'Mami', 'Papi', 'Eglis', 'Williams', 'Eva', 'Alva', 'Yajaira', 'Ysel',
+      'Mimí', 'Yndira', 'Frank', 'Misleidys', 'Luis Miguel', 'Mathías', 'Elias',
+      'Isaias', 'Nane', 'Luz', 'Aurora', 'Jana'
+    ];
 
-    let currentTab = 'sorteo';
-    let wishlistFilter = 'ALL';
-    let wishlistSearch = '';
-    let wishlistsState = {};
-    let memoriesState = [];
+    const COUPLES = [
+      ['Papi', 'Mami'],
+      ['Frank', 'Yndira'],
+      ['Eglis', 'Williams'],
+      ['Luis Miguel', 'Misleidys'],
+      ['Mimí', 'Ysel']
+    ];
+
+    const SIBLING_GROUPS = [
+      ['Mathías', 'Elias', 'Isaias'],
+      ['Jana', 'Aurora', 'Luz']
+    ];
+
+    const ASSIGNMENTS_KEY = 'rodriguez_vargas_assignments_v1';
+    const OPENED_KEY = 'rodriguez_vargas_opened_v1';
+    const WISHLIST_STORAGE_KEY = 'rodriguez_vargas_wishlists_v1';
+    const GALLERY_STORAGE_KEY = 'rodriguez_vargas_gallery_v1';
 
     const DEFAULT_PLACEHOLDERS = [
-      {
-        id: 'ph-1',
-        title: 'Nochebuena en familia',
-        subtitle: 'Sube tu foto favorita de la cena',
-        gradient: 'from-[#991b1b] via-[#7f1d1d] to-[#14532d]',
-        emoji: '🎄'
-      },
-      {
-        id: 'ph-2',
-        title: 'La familia Rodríguez - Vargas',
-        subtitle: 'Nuestro recuerdo juntos',
-        gradient: 'from-[#14532d] via-[#166534] to-[#92400e]',
-        emoji: '👨‍👩‍👧‍👦'
-      },
-      {
-        id: 'ph-3',
-        title: 'Los más peques',
-        subtitle: '¡La alegría de la Navidad!',
-        gradient: 'from-[#b45309] via-[#991b1b] to-[#14532d]',
-        emoji: '🎁'
-      }
+      { id: 'ph-1', title: 'Nochebuena en familia', subtitle: 'Sube tu foto favorita de la cena', gradient: 'from-[#991b1b] via-[#7f1d1d] to-[#14532d]', emoji: '🎄' },
+      { id: 'ph-2', title: 'La familia Rodríguez - Vargas', subtitle: 'Nuestro recuerdo juntos', gradient: 'from-[#14532d] via-[#166534] to-[#92400e]', emoji: '✨' },
+      { id: 'ph-3', title: 'Los más pequeños', subtitle: '¡La alegría de la Navidad!', gradient: 'from-[#b45309] via-[#991b1b] to-[#14532d]', emoji: '🎁' }
     ];
-<!-- ... existing code ... -->
-    function saveGalleryPhotos(photos) {
-      memoriesState = photos;
-      try {
-        localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(photos));
-        if (typeof db !== 'undefined' && db && typeof firebaseSaveMemoryList === 'function') {
-          firebaseSaveMemoryList(photos);
-        }
-        return true;
-      } catch (e) {
-        showToast('La galería está llena. Intenta subir una foto más pequeña.', 'error');
-        return false;
-      }
-    }
 
-    function loadWishlists() {
-      try {
-        const raw = localStorage.getItem(WISHLIST_STORAGE_KEY);
-        const parsed = raw ? JSON.parse(raw) : {};
-        return (parsed && typeof parsed === 'object') ? parsed : {};
-      } catch (e) {
-        return {};
-      }
-    }
-
-    function saveWishlists(data) {
-      wishlistsState = data;
-      try {
-        localStorage.setItem(WISHLIST_STORAGE_KEY, JSON.stringify(data));
-        if (typeof db !== 'undefined' && db && typeof firebaseSaveWishlists === 'function') {
-          firebaseSaveWishlists(data);
-        }
-        return true;
-      } catch (e) {
-        showToast('No se pudo guardar la lista de deseos.', 'error');
-        return false;
-      }
-    }
+    let currentTab = 'sorteo';
+    let adminUnlocked = false;
+    let wishlistFilter = 'ALL';
+    let wishlistSearch = '';
+    let assignmentsState = loadAssignments();
+    let openedState = loadOpened();
+    let wishlistsState = loadWishlists();
+    let memoriesState = loadMemories();
 
     function escapeHtml(str) {
       return String(str || '')
@@ -136,387 +97,20 @@
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
+        .replace(/'/g, '&#039;');
     }
 
-    function updateNavTabsUI() {
-      const nav = document.getElementById('mainNav');
-      if (!nav) return;
-      nav.querySelectorAll('[data-tab]').forEach(btn => {
-        const tab = btn.getAttribute('data-tab');
-        const active = (tab === 'admin' && isAdminRoute) || (!isAdminRoute && tab === currentTab);
-        btn.classList.toggle('nav-tab-active', active);
-        if (active) {
-          btn.classList.remove('bg-white', 'text-[#14532d]', 'text-[#991b1b]', 'border-amber-200');
-        } else {
-          btn.classList.add('bg-white', 'border-amber-200');
-          btn.classList.toggle('text-[#991b1b]', tab === 'admin');
-          btn.classList.toggle('text-[#14532d]', tab !== 'admin');
-        }
-      });
+    function showToast(msg, type) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.className = 'fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl text-sm font-semibold shadow-lg text-white border border-[#d4af37] ' +
+        (type === 'error' ? 'bg-[#991b1b]' : 'bg-[#14532d]');
+      el.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2800);
     }
 
-    function bindNavEvents() {
-      const nav = document.getElementById('mainNav');
-      if (!nav) return;
-      nav.querySelectorAll('[data-tab]').forEach(btn => {
-        btn.onclick = () => {
-          const tab = btn.getAttribute('data-tab');
-          if (tab === 'admin') {
-            isAdminRoute = true;
-            currentTab = 'admin';
-          } else {
-            isAdminRoute = false;
-            currentTab = tab;
-          }
-          render();
-        };
-      });
-    }
-
-    function renderWishlistsView(root) {
-      if (!Object.keys(wishlistsState).length) {
-        wishlistsState = loadWishlists();
-      }
-      const completedCount = PARTICIPANTS.filter(n => {
-        const w = wishlistsState[n];
-        return w && (w.wish1 || w.wish2 || w.wish3 || w.colorsSizes || w.note);
-      }).length;
-
-      const filteredNames = PARTICIPANTS.filter(n => {
-        if (wishlistFilter === 'FILLED') {
-          const w = wishlistsState[n];
-          if (!(w && (w.wish1 || w.wish2 || w.wish3 || w.colorsSizes || w.note))) return false;
-        }
-        if (wishlistFilter !== 'ALL' && wishlistFilter !== 'FILLED' && n !== wishlistFilter) return false;
-        if (wishlistSearch.trim()) {
-          const q = wishlistSearch.toLowerCase();
-          const w = wishlistsState[n] || {};
-          const hay = `${n} ${w.wish1 || ''} ${w.wish2 || ''} ${w.wish3 || ''} ${w.colorsSizes || ''} ${w.note || ''}`.toLowerCase();
-          return hay.includes(q);
-        }
-        return true;
-      });
-
-      const cardsHtml = filteredNames.map(name => {
-        const w = wishlistsState[name] || {};
-        const wishes = [w.wish1, w.wish2, w.wish3].filter(Boolean);
-        const hasData = wishes.length > 0 || w.colorsSizes || w.note;
-        return `
-          <div class="rounded-2xl border ${hasData ? 'border-[#d4af37]/60 bg-white' : 'border-dashed border-amber-300/80 bg-[#fefce8]/60'} p-4 shadow-sm space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="w-8 h-8 rounded-full bg-gradient-to-br from-[#991b1b] to-[#14532d] text-[#fefce8] text-xs font-extrabold flex items-center justify-center shadow">
-                  ${escapeHtml(name.slice(0, 2).toUpperCase())}
-                </span>
-                <div>
-                  <h4 class="text-sm font-extrabold text-[#14532d] leading-tight">${escapeHtml(name)}</h4>
-                  <p class="text-[10px] font-semibold ${hasData ? 'text-emerald-700' : 'text-amber-700'}">
-                    ${hasData ? '✅ Lista publicada' : '⏳ Aún sin deseos'}
-                  </p>
-                </div>
-              </div>
-              <button data-edit-wish="${escapeHtml(name)}" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-[#991b1b] text-[11px] font-bold transition">
-                ${hasData ? 'Editar' : '+ Agregar'}
-              </button>
-            </div>
-            ${hasData ? `
-              ${wishes.length ? `
-                <ul class="space-y-1 pl-1 pt-1">
-                  ${wishes.map((item, i) => `
-                    <li class="text-xs text-slate-800 flex items-start gap-2">
-                      <span class="text-[#991b1b] font-extrabold">${i + 1}.</span>
-                      <span>${escapeHtml(item)}</span>
-                    </li>
-                  `).join('')}
-                </ul>
-              ` : ''}
-              ${w.colorsSizes ? `
-                <p class="text-[11px] text-slate-700 bg-amber-50/80 border border-amber-200/70 rounded-lg px-2.5 py-1.5">
-                  <strong class="text-[#14532d]">Tallas / Colores:</strong> ${escapeHtml(w.colorsSizes)}
-                </p>
-              ` : ''}
-              ${w.note ? `
-                <p class="text-[11px] text-slate-600 italic border-l-2 border-[#d4af37] pl-2">
-                  "${escapeHtml(w.note)}"
-                </p>
-              ` : ''}
-            ` : `
-              <p class="text-[11px] text-slate-500">Todavía no ha escrito qué le gustaría recibir en el intercambio.</p>
-            `}
-          </div>
-        `;
-      }).join('');
-
-      root.innerHTML = `
-        <div class="space-y-5 animate-pop">
-          <div class="text-center space-y-1">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#991b1b]/10 text-[#991b1b] text-[11px] font-bold border border-[#d4af37]/50">
-              <span>📝</span> Pública para toda la familia
-            </div>
-            <h2 class="text-xl font-extrabold text-[#14532d]">Lista de Deseos 2026</h2>
-            <p class="text-xs text-slate-600">Escribe hasta 3 ideas, tus tallas/colores favoritos y una nota para inspirar a tu amigo secreto.</p>
-            <p class="text-[11px] font-bold text-[#991b1b]">${completedCount} / ${PARTICIPANTS.length} familiares ya compartieron sus deseos</p>
-          </div>
-
-          <!-- Wishlist Editor Card -->
-          <form id="wishlistForm" class="bg-gradient-to-br from-[#fefce8] to-amber-50 border border-[#d4af37]/70 rounded-2xl p-4 space-y-3 shadow-sm">
-            <div class="font-extrabold text-sm text-[#14532d] flex items-center gap-1.5">
-              <span>✨</span> Agregar o actualizar mis deseos
-            </div>
-            <div>
-              <label class="block text-[11px] font-bold text-slate-700 mb-1">¿Quién eres?</label>
-              <select id="wishPersonSelect" class="w-full px-3 py-2.5 rounded-xl border border-amber-300 bg-white text-sm font-semibold text-[#14532d] focus:outline-none focus:ring-2 focus:ring-[#d4af37]">
-                <option value="">Selecciona tu nombre...</option>
-                ${PARTICIPANTS.map(n => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('')}
-              </select>
-            </div>
-            <div class="grid grid-cols-1 gap-2">
-              <input id="wish1Input" type="text" maxlength="80" placeholder="Deseo 1 (ej: Perfume dulce, camisa polo, libro...)"
-                class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-              <input id="wish2Input" type="text" maxlength="80" placeholder="Deseo 2 (opcional)"
-                class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-              <input id="wish3Input" type="text" maxlength="80" placeholder="Deseo 3 (opcional)"
-                class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-            </div>
-            <div>
-              <input id="wishColorsSizes" type="text" maxlength="80" placeholder="Tallas / colores favoritos (ej: Talla M, azul o dorado)"
-                class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-            </div>
-            <div>
-              <textarea id="wishNoteInput" rows="2" maxlength="160" placeholder="Nota corta o pista (ej: me encantan los chocolates sin nueces)"
-                class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]"></textarea>
-            </div>
-            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#991b1b] to-[#7f1d1d] hover:from-[#7f1d1d] hover:to-[#991b1b] text-[#fefce8] border border-[#d4af37]/60 text-xs font-extrabold shadow transition">
-              🎁 Guardar mi lista de deseos
-            </button>
-          </form>
-
-          <!-- Filter Bar -->
-          <div class="space-y-2">
-            <div class="flex flex-col sm:flex-row gap-2">
-              <input id="wishSearchInput" type="text" value="${escapeHtml(wishlistSearch)}" placeholder="Buscar por nombre o regalo..."
-                class="flex-1 px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-              <select id="wishFilterSelect" class="px-3 py-2 rounded-xl border border-amber-200 bg-white text-xs font-semibold text-[#14532d] focus:outline-none focus:ring-2 focus:ring-[#d4af37]">
-                <option value="ALL" ${wishlistFilter === 'ALL' ? 'selected' : ''}>Todos (${PARTICIPANTS.length})</option>
-                <option value="FILLED" ${wishlistFilter === 'FILLED' ? 'selected' : ''}>Solo con deseos (${completedCount})</option>
-                ${PARTICIPANTS.map(n => `<option value="${escapeHtml(n)}" ${wishlistFilter === n ? 'selected' : ''}>${escapeHtml(n)}</option>`).join('')}
-              </select>
-            </div>
-          </div>
-
-          <!-- Public Wishlist Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            ${cardsHtml || '<p class="col-span-full text-center text-xs text-slate-500 py-6">No hay resultados con ese filtro.</p>'}
-          </div>
-        </div>
-      `;
-
-      const selectEl = document.getElementById('wishPersonSelect');
-      const w1 = document.getElementById('wish1Input');
-      const w2 = document.getElementById('wish2Input');
-      const w3 = document.getElementById('wish3Input');
-      const cs = document.getElementById('wishColorsSizes');
-      const nt = document.getElementById('wishNoteInput');
-
-      const fillFormFor = (personName) => {
-        const w = wishlistsState[personName] || {};
-        w1.value = w.wish1 || '';
-        w2.value = w.wish2 || '';
-        w3.value = w.wish3 || '';
-        cs.value = w.colorsSizes || '';
-        nt.value = w.note || '';
-      };
-
-      selectEl.onchange = () => fillFormFor(selectEl.value);
-
-      root.querySelectorAll('[data-edit-wish]').forEach(btn => {
-        btn.onclick = () => {
-          const name = btn.getAttribute('data-edit-wish');
-          selectEl.value = name;
-          fillFormFor(name);
-          document.getElementById('wishlistForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
-        };
-      });
-
-      document.getElementById('wishlistForm').onsubmit = (e) => {
-        e.preventDefault();
-        const name = selectEl.value;
-        if (!name) {
-          showToast('Selecciona tu nombre primero.', 'error');
-          return;
-        }
-        const next = { ...wishlistsState };
-        next[name] = {
-          wish1: w1.value.trim(),
-          wish2: w2.value.trim(),
-          wish3: w3.value.trim(),
-          colorsSizes: cs.value.trim(),
-          note: nt.value.trim(),
-          updatedAt: new Date().toISOString()
-        };
-        if (saveWishlists(next)) {
-          showToast(`¡Lista de deseos de ${name} guardada!`, 'success');
-          render();
-        }
-      };
-
-      document.getElementById('wishSearchInput').oninput = (e) => {
-        wishlistSearch = e.target.value;
-        render();
-      };
-      document.getElementById('wishFilterSelect').onchange = (e) => {
-        wishlistFilter = e.target.value;
-        render();
-      };
-    }
-
-    function renderMemoriesView(root) {
-      const photos = memoriesState.length ? memoriesState : loadGalleryPhotos();
-      const tilts = ['-rotate-1', 'rotate-1', '-rotate-2', 'rotate-2'];
-
-      const polaroids = photos.map((photo, idx) => {
-        const tilt = tilts[idx % tilts.length];
-        return `
-          <article class="polaroid-card ${tilt} rounded-xl p-2.5 pb-4 flex flex-col relative">
-            <button data-delete-photo="${idx}" title="Eliminar recuerdo"
-              class="absolute top-1.5 right-1.5 z-10 w-6 h-6 rounded-full bg-black/60 hover:bg-[#991b1b] text-white text-xs font-bold flex items-center justify-center transition">
-              ×
-            </button>
-            <div class="rounded-lg overflow-hidden bg-amber-50 border border-amber-100">
-              <img src="${photo.dataUrl}" alt="${escapeHtml(photo.caption || 'Recuerdo familiar')}" class="w-full h-44 object-cover" />
-            </div>
-            <div class="pt-2.5 px-1 text-center space-y-1">
-              <h4 class="text-xs font-extrabold text-[#14532d] leading-snug">${escapeHtml(photo.caption || 'Recuerdo del Intercambio')}</h4>
-              ${photo.dedication ? `<p class="text-[11px] text-slate-600 italic leading-snug">"${escapeHtml(photo.dedication)}"</p>` : ''}
-              <p class="text-[10px] font-bold text-[#991b1b] pt-0.5">— ${escapeHtml(photo.author || 'Familia Rodríguez - Vargas')}</p>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-      const placeholderCards = DEFAULT_PLACEHOLDERS.slice(0, Math.max(0, 3 - photos.length)).map((ph, i) => `
-        <div class="polaroid-card ${tilts[i % tilts.length]} rounded-xl p-2.5 pb-4">
-          <div class="rounded-lg h-44 bg-gradient-to-br ${ph.gradient} text-[#fefce8] p-4 flex flex-col items-center justify-center text-center">
-            <div class="text-3xl mb-1.5 drop-shadow">${ph.emoji}</div>
-            <p class="text-xs font-extrabold leading-tight">${ph.title}</p>
-            <p class="text-[10px] text-amber-200/90 mt-1">${ph.subtitle}</p>
-          </div>
-          <p class="text-[10px] text-center font-bold text-slate-500 pt-2.5">Navidad 2026</p>
-        </div>
-      `).join('');
-
-      root.innerHTML = `
-        <div class="space-y-5 animate-pop">
-          <div class="text-center space-y-1">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-[#14532d] text-[11px] font-bold border border-emerald-300">
-              <span>📸</span> Álbum Oficial · Navidad 2026
-            </div>
-            <h2 class="text-xl font-extrabold text-[#14532d]">Recuerdos del Intercambio</h2>
-            <p class="text-xs text-slate-600">Sube las fotos abriendo los regalos, con tu nombre y una dedicatoria para que queden guardadas.</p>
-          </div>
-
-          <!-- Upload Memory Card -->
-          <div id="photoDropZone" class="rounded-2xl border-2 border-dashed border-[#d4af37] bg-gradient-to-br from-[#fefce8] to-amber-50 p-4 space-y-3 transition">
-            <div class="font-extrabold text-sm text-[#991b1b] flex items-center gap-1.5">
-              <span>🎄</span> Subir un nuevo recuerdo
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <input id="photoCaptionInput" type="text" maxlength="50" placeholder="Título (ej: Abriendo regalos)"
-                class="px-3 py-2 rounded-xl border border-amber-200 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#d4af37]" />
-              <select id="photoAuthorSelect" class="px-3 py-2 rounded-xl border border-amber-200 text-xs font-semibold text-[#14532d] bg-white focus:outline-none focus:ring-2 focus:ring-[#d4af37]">
-                <option value="">¿Quién sube la foto?</option>
-                ${PARTICIPANTS.map(n => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('')}
-                <option value="Esteban (Admin)">Esteban (Admin)</option>
-              </select>
-            </div>
-            <textarea id="photoDedicationInput" rows="2" maxlength="120" placeholder="Dedicatoria corta (ej: ¡Gracias por este regalo tan especial!)"
-              class="w-full px-3 py-2 rounded-xl border border-amber-200 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-[#d4af37]"></textarea>
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
-              <p class="text-[10px] text-slate-500">También puedes arrastrar y soltar la foto aquí</p>
-              <label class="w-full sm:w-auto cursor-pointer px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#14532d] to-[#166534] hover:from-[#166534] hover:to-[#14532d] text-[#fefce8] border border-[#d4af37]/60 text-xs font-extrabold text-center shadow transition">
-                + Elegir foto y guardar
-                <input id="photoFileInput" type="file" accept="image/*" class="hidden" />
-              </label>
-            </div>
-          </div>
-
-          <!-- Polaroid Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
-            ${polaroids}
-            ${placeholderCards}
-          </div>
-        </div>
-      `;
-
-      bindGalleryEvents(root);
-    }
-
-    function renderGalleryHtml(photos) {
-      const cards = [];
-<!-- ... existing code ... -->
-    function bindGalleryEvents(root) {
-      const fileInput = root.querySelector('#photoFileInput');
-      const captionInput = root.querySelector('#photoCaptionInput');
-      const authorSelect = root.querySelector('#photoAuthorSelect');
-      const dedicationInput = root.querySelector('#photoDedicationInput');
-      const dropZone = root.querySelector('#photoDropZone');
-
-      const handleFile = (file) => {
-        if (!file || !file.type.startsWith('image/')) {
-          showToast('Por favor selecciona un archivo de imagen válido.', 'error');
-          return;
-        }
-        const reader = new FileReader();
-        reader.onload = (ev) => {
-          const photos = loadGalleryPhotos();
-          photos.unshift({
-            dataUrl: ev.target.result,
-            caption: (captionInput?.value || '').trim() || 'Recuerdo familiar',
-            author: (authorSelect?.value || '').trim() || 'Familia Rodríguez - Vargas',
-            dedication: (dedicationInput?.value || '').trim(),
-            addedAt: new Date().toISOString()
-          });
-          if (saveGalleryPhotos(photos)) {
-            showToast('¡Recuerdo agregado al Álbum 2026!', 'success');
-            render();
-          }
-        };
-        reader.readAsDataURL(file);
-      };
-<!-- ... existing code ... -->
-    function render() {
-      const root = document.getElementById('appRoot');
-      if (!root) return;
-      updateNavTabsUI();
-
-      if (isAdminRoute) {
-        renderAdminView(root);
-        return;
-      }
-      if (activeToken) {
-        renderParticipantView(root, activeToken);
-        return;
-      }
-      if (currentTab === 'deseos') {
-        renderWishlistsView(root);
-        return;
-      }
-      if (currentTab === 'recuerdos') {
-        renderMemoriesView(root);
-        return;
-      }
-      renderHomeView(root);
-    }
-
-    // Boot
-    window.addEventListener('DOMContentLoaded', () => {
-      initSnowflakes();
-      wishlistsState = loadWishlists();
-      memoriesState = loadGalleryPhotos();
-      bindNavEvents();
-      initFirebase();
-    });
-  </script>
-</body>
-</html>
+    function isExcluded(giver, receiver) {
+      if (giver === receiver) return true;
+      for (const [a, b] of COUPLES) {
+        if ((giver === a && receiver === b) || (giver
